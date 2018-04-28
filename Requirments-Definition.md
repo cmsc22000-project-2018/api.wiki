@@ -17,4 +17,5 @@ API team calls `find(redisContext*, "TFIND trie* char*"): bool`
 
 Trie team calls `TFIND(trie*, char*): bool`
 
+## UML Diagram
 Find the UML diagram attached. 
