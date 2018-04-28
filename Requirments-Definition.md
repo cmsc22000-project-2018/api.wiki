@@ -12,7 +12,9 @@ strings, lists, nodes, tries, etc.
 ## Methods
 ### Use case 1:
 Spellcheck team calls `valid_word(char*, trie*)`
+
 API team calls `find(redisContext*, "TFIND trie* char*"): bool`
+
 Trie team calls `TFIND(trie*, char*): bool`
 
 Find the UML diagram attached. 
