@@ -1,13 +1,13 @@
 ## Purpose
-The purpose of our API is to facilitate transfer data between the client and the server.
+A wrapper class for the "Hiredis" library that facilitates data transfer between the client and the server.
 
 ## API Requirements
 ### Functionalities
-Inserting and removing nodes from the trie
-Finding a target node within the given trie
-Supporting calls to the Redis server
+Inserting and removing nodes from a given trie
+Finding a target node within a given trie
+Supporting get/request calls to the Redis server
 ### Data we'll be working with 
-strings, lists, nodes, tries, etc.
+redisContext and tries
 
 ## Methods
 ### Use case 1:
