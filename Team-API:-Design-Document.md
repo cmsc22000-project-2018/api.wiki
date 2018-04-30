@@ -27,8 +27,14 @@ API team calls `find(redisContext*, "NEXT_ITEM trie* char"): bool`
 
 Trie team calls `TRIE_SEARCH(char* word, trie_t* t): int`
 
-### Use case 3:
+Trie team returns validated `match*`
 
+### Use case 3:
+Autocomplete team calls `define_new_word(char* pf, trie_t* dict): trie_t*`
+
+API team calls `find(redisContext, "INSERT trie* char"): bool`
+
+Trie team calls `insert_string(char* word, trie_t* t): int`
 
 ## UML Diagram
 Find the UML diagram attached. 
