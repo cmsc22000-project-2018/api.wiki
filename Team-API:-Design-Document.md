@@ -15,15 +15,15 @@ Supporting get/request calls to the Redis server
 ### Data we'll be working with 
 `redisContext` and `trie`s
 
-## Methods
-### Use case 1:
+## Use Cases
+### Example 1 (checking if a word is valid within a trie):
 Spellcheck team calls `valid_word(char*, trie*)`
 
 API team calls `find(redisContext*, "TFIND trie* char*"): bool`
 
 Trie team calls `TFIND(trie*, char*): bool`
 
-### Use case 2:
+### Example 2 (finding the next match in a trie):
 Fulltext team calls `next_match(match* match): match*`
 
 API team calls `find(redisContext*, "NEXT_ITEM trie* char"): bool`
@@ -32,7 +32,7 @@ Trie team calls `TRIE_SEARCH(char* word, trie_t* t): int`
 
 Trie team returns validated `match*`
 
-### Use case 3:
+### Example 3 (defining a new word in a trie):
 Autocomplete team calls `define_new_word(char* pf, trie_t* dict): trie_t*`
 
 API team calls `find(redisContext, "INSERT trie* char"): bool`
