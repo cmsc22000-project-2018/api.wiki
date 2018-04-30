@@ -10,7 +10,7 @@ Finding a target node within a given trie
 
 Supporting get/request calls to the Redis server
 
-## Method
+### Method
 Given a shell command, retrieve or store data into the data structure on the Redis server via the Hiredis library.
 
 ### Data we'll be working with 
