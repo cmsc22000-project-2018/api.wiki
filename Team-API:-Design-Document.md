@@ -3,7 +3,7 @@ Team API is building a high-level API to work with the 'trie' data structure imp
 
 
 ## API Requirements
-### Functionalities
+### Functionalities identified 
 Inserting and removing nodes from a given trie
 
 Finding a target node within a given trie
