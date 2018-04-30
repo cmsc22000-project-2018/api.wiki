@@ -1,5 +1,5 @@
 ## Purpose
-A wrapper class for the "Hiredis" library that facilitates data transfer between the client and the server.
+Team API is building a high-level API to work with the 'trie' data structure implemented. Other teams will use the API to interact with tries. 
 
 ## API Requirements
 ### Functionalities
