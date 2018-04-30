@@ -1,8 +1,6 @@
 ## Purpose
-Team API is building a high-level API to work with the 'trie' data structure implemented. Other teams will use the API to interact with tries. 
+Team API is building a high-level API to work with the 'trie' data structure implemented. The purpose of our API is to facilitate transfer data between the client and the server.
 
-## Method
-Given a shell command, retrieve or store data into the data structure on the Redis server via the Hiredis library.
 
 ## API Requirements
 ### Functionalities
@@ -11,6 +9,9 @@ Inserting and removing nodes from a given trie
 Finding a target node within a given trie
 
 Supporting get/request calls to the Redis server
+
+## Method
+Given a shell command, retrieve or store data into the data structure on the Redis server via the Hiredis library.
 
 ### Data we'll be working with 
 `redisContext` and `trie`s
