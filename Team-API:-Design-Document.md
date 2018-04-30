@@ -42,3 +42,11 @@ Trie team calls `insert_string(char* word, trie_t* t): int`
 
 ## UML Diagram
 Find the UML diagram attached. 
+
+##Hiredis
+HIREDIS 
+Task for the week is to write a wrapper for the hiredis client 
+Hiredis is a client library for redis that uses a high-level API but has minimal explicit bindings for commands in redis. 
+If we wrap hiredis, we essentially use code to turn the hiredis library into a different interface 
+Hiredis had synchronous, asynchronous and reply parsing API 
+
