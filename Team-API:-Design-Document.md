@@ -10,7 +10,7 @@ Finding a target node within a given trie
 Supporting get/request calls to the Redis server
 
 ### Data we'll be working with 
-redisContext and tries
+`redisContext` and `trie`s
 
 ## Methods
 ### Use case 1:
