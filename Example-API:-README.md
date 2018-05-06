@@ -2,9 +2,9 @@ Welcome to the example API provided by AK, Neha, Vanessa, and Alan!
 
 ## This *EXAMPLE* API uses an existing Redis data structure called "sorted sets."
   * More information about existing Redis data structures can be found at:
-    https://redis.io/topics/data-types
+     https://redis.io/topics/data-types
   * The available commands for the sorted set data structure can be found at:
-   - https://redis.io/commands#sorted_set
+     https://redis.io/commands#sorted_set
 
 # Purpose
 The purpose of this example is to allow the application teams (or whoever is using
