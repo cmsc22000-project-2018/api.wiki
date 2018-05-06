@@ -74,7 +74,7 @@ Let's dive into the use cases for the leaderboard of this bomb game:
 
   - Call our function getDefused() and it will return a list of users who succeded! 
 
-# TL;DR TL;DR TL;DR TL;DR TL;DR TL;DR TL;DR TL;DR TL;DR TL;DR TL;DR TL;DR TL;DR
+# TL;DR TL;DR TL;DR TL;DR TL;DR TL;DR
 
 The point of this example API is to let you know that you don't need to worry about
 talking with the Redis server, because we'll do that for you. All you need to do
