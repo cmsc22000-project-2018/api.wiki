@@ -19,9 +19,9 @@ Given a shell command, retrieve or store data into the data structure on the Red
 ### Structure
 At the top level of the API, we have
 * an **include** directory that contains all of the header files,
-  _trie.h_, for working with tries, 
-  _zset.h_, for working with sorted sets, and
-  _common.h_, for functions that are used by both tries and sorted sets.
+  * _trie.h_, for working with tries, 
+  * _zset.h_, for working with sorted sets, and
+  * _common.h_, for functions that are used by both tries and sorted sets.
 * a **lib** directory by which we access the Redis server,
 * a **samples** directory with example implementations of the code
 * a **src** directory with implementations of all the header files,
