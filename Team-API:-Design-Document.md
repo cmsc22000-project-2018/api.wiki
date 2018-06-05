@@ -18,20 +18,20 @@ Given a shell command, retrieve or store data into the data structure on the Red
 
 ### Structure
 At the top level of the API, we have
-an **include** directory that contains all of the header files,
-* trie.h, for working with tries, 
-* zset.h, for working with sorted sets, and
-* common.h, for functions that are used by both tries and sorted sets.
-a **lib** directory by which we access the Redis server,
-a **samples** directory with example implementations of the code
-a **src** directory with implementations of all the header files,
-a **tests** directory that contains all the tests,
-a **gitignore** that tells Git which files to exclude from commits, 
-a **gitmodules** file that defines the properties of the API submodule, 
-a **YAML** file, 
-an **AUTHORS** file with the names of the members of the API team,
-a **Makefile**, and
-a **README** that contains instructions for installing and using the API. 
+* an **include** directory that contains all of the header files,
+* * trie.h, for working with tries, 
+* * zset.h, for working with sorted sets, and
+* * common.h, for functions that are used by both tries and sorted sets.
+* a **lib** directory by which we access the Redis server,
+* a **samples** directory with example implementations of the code
+* a **src** directory with implementations of all the header files,
+* a **tests** directory that contains all the tests,
+* a **gitignore** that tells Git which files to exclude from commits, 
+* a **gitmodules** file that defines the properties of the API submodule, 
+* a **YAML** file, 
+* an **AUTHORS** file with the names of the members of the API team,
+* a **Makefile**, and
+* a **README** that contains instructions for installing and using the API. 
 
 ## Use Cases
 ### Example 1 (checking if a word is valid within a trie):
